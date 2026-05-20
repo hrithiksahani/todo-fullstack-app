@@ -1,0 +1,15 @@
+# Node modules
+node_modules/
+
+# React build
+build/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Java target
+target/
+
+# Logs
+*.log
